@@ -1,0 +1,2882 @@
+{
+  "agents": [
+    "agent_ac_adv",
+    "agent_bjarni",
+    "agent_dropout",
+    "agent_dual",
+    "agent_dual_final",
+    "agent_dual_observer",
+    "agent_encoder_dropout",
+    "agent_group5_submit",
+    "agent_micro",
+    "agent_neural_plain",
+    "agent_ppo",
+    "agent_sarsa",
+    "agent_tesauro_relu",
+    "agent_transformer",
+    "gnubg_player",
+    "pubeval_player",
+    "random_player"
+  ],
+  "meta": {
+    "created": 1765709341.686801
+  },
+  "pairs": {
+    "agent_ac_adv||agent_bjarni": {
+      "a": "agent_ac_adv",
+      "b": "agent_bjarni",
+      "games": 1000,
+      "losses": {
+        "agent_ac_adv": 1,
+        "agent_bjarni": 999
+      },
+      "points_against": {
+        "agent_ac_adv": 1,
+        "agent_bjarni": 2570
+      },
+      "points_for": {
+        "agent_ac_adv": 2570,
+        "agent_bjarni": 1
+      },
+      "wins": {
+        "agent_ac_adv": 999,
+        "agent_bjarni": 1
+      }
+    },
+    "agent_ac_adv||agent_dropout": {
+      "a": "agent_ac_adv",
+      "b": "agent_dropout",
+      "games": 1000,
+      "losses": {
+        "agent_ac_adv": 488,
+        "agent_dropout": 512
+      },
+      "points_against": {
+        "agent_ac_adv": 708,
+        "agent_dropout": 955
+      },
+      "points_for": {
+        "agent_ac_adv": 955,
+        "agent_dropout": 708
+      },
+      "wins": {
+        "agent_ac_adv": 512,
+        "agent_dropout": 488
+      }
+    },
+    "agent_ac_adv||agent_dual": {
+      "a": "agent_ac_adv",
+      "b": "agent_dual",
+      "games": 1000,
+      "losses": {
+        "agent_ac_adv": 391,
+        "agent_dual": 609
+      },
+      "points_against": {
+        "agent_ac_adv": 662,
+        "agent_dual": 982
+      },
+      "points_for": {
+        "agent_ac_adv": 982,
+        "agent_dual": 662
+      },
+      "wins": {
+        "agent_ac_adv": 609,
+        "agent_dual": 391
+      }
+    },
+    "agent_ac_adv||agent_dual_final": {
+      "a": "agent_ac_adv",
+      "b": "agent_dual_final",
+      "games": 1000,
+      "losses": {
+        "agent_ac_adv": 520,
+        "agent_dual_final": 480
+      },
+      "points_against": {
+        "agent_ac_adv": 844,
+        "agent_dual_final": 798
+      },
+      "points_for": {
+        "agent_ac_adv": 798,
+        "agent_dual_final": 844
+      },
+      "wins": {
+        "agent_ac_adv": 480,
+        "agent_dual_final": 520
+      }
+    },
+    "agent_ac_adv||agent_dual_observer": {
+      "a": "agent_ac_adv",
+      "b": "agent_dual_observer",
+      "games": 1000,
+      "losses": {
+        "agent_ac_adv": 494,
+        "agent_dual_observer": 506
+      },
+      "points_against": {
+        "agent_ac_adv": 818,
+        "agent_dual_observer": 784
+      },
+      "points_for": {
+        "agent_ac_adv": 784,
+        "agent_dual_observer": 818
+      },
+      "wins": {
+        "agent_ac_adv": 506,
+        "agent_dual_observer": 494
+      }
+    },
+    "agent_ac_adv||agent_encoder_dropout": {
+      "a": "agent_ac_adv",
+      "b": "agent_encoder_dropout",
+      "games": 1000,
+      "losses": {
+        "agent_ac_adv": 1,
+        "agent_encoder_dropout": 999
+      },
+      "points_against": {
+        "agent_ac_adv": 1,
+        "agent_encoder_dropout": 2137
+      },
+      "points_for": {
+        "agent_ac_adv": 2137,
+        "agent_encoder_dropout": 1
+      },
+      "wins": {
+        "agent_ac_adv": 999,
+        "agent_encoder_dropout": 1
+      }
+    },
+    "agent_ac_adv||agent_group5_submit": {
+      "a": "agent_ac_adv",
+      "b": "agent_group5_submit",
+      "games": 1000,
+      "losses": {
+        "agent_ac_adv": 582,
+        "agent_group5_submit": 418
+      },
+      "points_against": {
+        "agent_ac_adv": 844,
+        "agent_group5_submit": 641
+      },
+      "points_for": {
+        "agent_ac_adv": 641,
+        "agent_group5_submit": 844
+      },
+      "wins": {
+        "agent_ac_adv": 418,
+        "agent_group5_submit": 582
+      }
+    },
+    "agent_ac_adv||agent_micro": {
+      "a": "agent_ac_adv",
+      "b": "agent_micro",
+      "games": 1000,
+      "losses": {
+        "agent_ac_adv": 186,
+        "agent_micro": 814
+      },
+      "points_against": {
+        "agent_ac_adv": 229,
+        "agent_micro": 1234
+      },
+      "points_for": {
+        "agent_ac_adv": 1234,
+        "agent_micro": 229
+      },
+      "wins": {
+        "agent_ac_adv": 814,
+        "agent_micro": 186
+      }
+    },
+    "agent_ac_adv||agent_neural_plain": {
+      "a": "agent_ac_adv",
+      "b": "agent_neural_plain",
+      "games": 1000,
+      "losses": {
+        "agent_ac_adv": 1,
+        "agent_neural_plain": 999
+      },
+      "points_against": {
+        "agent_ac_adv": 1,
+        "agent_neural_plain": 2309
+      },
+      "points_for": {
+        "agent_ac_adv": 2309,
+        "agent_neural_plain": 1
+      },
+      "wins": {
+        "agent_ac_adv": 999,
+        "agent_neural_plain": 1
+      }
+    },
+    "agent_ac_adv||agent_ppo": {
+      "a": "agent_ac_adv",
+      "b": "agent_ppo",
+      "games": 1000,
+      "losses": {
+        "agent_ac_adv": 548,
+        "agent_ppo": 452
+      },
+      "points_against": {
+        "agent_ac_adv": 763,
+        "agent_ppo": 626
+      },
+      "points_for": {
+        "agent_ac_adv": 626,
+        "agent_ppo": 763
+      },
+      "wins": {
+        "agent_ac_adv": 452,
+        "agent_ppo": 548
+      }
+    },
+    "agent_ac_adv||agent_sarsa": {
+      "a": "agent_ac_adv",
+      "b": "agent_sarsa",
+      "games": 1000,
+      "losses": {
+        "agent_ac_adv": 5,
+        "agent_sarsa": 995
+      },
+      "points_against": {
+        "agent_ac_adv": 7,
+        "agent_sarsa": 2105
+      },
+      "points_for": {
+        "agent_ac_adv": 2105,
+        "agent_sarsa": 7
+      },
+      "wins": {
+        "agent_ac_adv": 995,
+        "agent_sarsa": 5
+      }
+    },
+    "agent_ac_adv||agent_tesauro_relu": {
+      "a": "agent_ac_adv",
+      "b": "agent_tesauro_relu",
+      "games": 1000,
+      "losses": {
+        "agent_ac_adv": 476,
+        "agent_tesauro_relu": 524
+      },
+      "points_against": {
+        "agent_ac_adv": 747,
+        "agent_tesauro_relu": 837
+      },
+      "points_for": {
+        "agent_ac_adv": 837,
+        "agent_tesauro_relu": 747
+      },
+      "wins": {
+        "agent_ac_adv": 524,
+        "agent_tesauro_relu": 476
+      }
+    },
+    "agent_ac_adv||agent_transformer": {
+      "a": "agent_ac_adv",
+      "b": "agent_transformer",
+      "games": 1000,
+      "losses": {
+        "agent_ac_adv": 578,
+        "agent_transformer": 422
+      },
+      "points_against": {
+        "agent_ac_adv": 875,
+        "agent_transformer": 659
+      },
+      "points_for": {
+        "agent_ac_adv": 659,
+        "agent_transformer": 875
+      },
+      "wins": {
+        "agent_ac_adv": 422,
+        "agent_transformer": 578
+      }
+    },
+    "agent_ac_adv||gnubg_player": {
+      "a": "agent_ac_adv",
+      "b": "gnubg_player",
+      "games": 1000,
+      "losses": {
+        "agent_ac_adv": 596,
+        "gnubg_player": 404
+      },
+      "points_against": {
+        "agent_ac_adv": 962,
+        "gnubg_player": 478
+      },
+      "points_for": {
+        "agent_ac_adv": 478,
+        "gnubg_player": 962
+      },
+      "wins": {
+        "agent_ac_adv": 404,
+        "gnubg_player": 596
+      }
+    },
+    "agent_ac_adv||pubeval_player": {
+      "a": "agent_ac_adv",
+      "b": "pubeval_player",
+      "games": 1000,
+      "losses": {
+        "agent_ac_adv": 283,
+        "pubeval_player": 717
+      },
+      "points_against": {
+        "agent_ac_adv": 452,
+        "pubeval_player": 866
+      },
+      "points_for": {
+        "agent_ac_adv": 866,
+        "pubeval_player": 452
+      },
+      "wins": {
+        "agent_ac_adv": 717,
+        "pubeval_player": 283
+      }
+    },
+    "agent_ac_adv||random_player": {
+      "a": "agent_ac_adv",
+      "b": "random_player",
+      "games": 1000,
+      "losses": {
+        "agent_ac_adv": 0,
+        "random_player": 1000
+      },
+      "points_against": {
+        "agent_ac_adv": 0,
+        "random_player": 2491
+      },
+      "points_for": {
+        "agent_ac_adv": 2491,
+        "random_player": 0
+      },
+      "wins": {
+        "agent_ac_adv": 1000,
+        "random_player": 0
+      }
+    },
+    "agent_bjarni||agent_dropout": {
+      "a": "agent_bjarni",
+      "b": "agent_dropout",
+      "games": 1000,
+      "losses": {
+        "agent_bjarni": 997,
+        "agent_dropout": 3
+      },
+      "points_against": {
+        "agent_bjarni": 2305,
+        "agent_dropout": 3
+      },
+      "points_for": {
+        "agent_bjarni": 3,
+        "agent_dropout": 2305
+      },
+      "wins": {
+        "agent_bjarni": 3,
+        "agent_dropout": 997
+      }
+    },
+    "agent_bjarni||agent_dual": {
+      "a": "agent_bjarni",
+      "b": "agent_dual",
+      "games": 1000,
+      "losses": {
+        "agent_bjarni": 997,
+        "agent_dual": 3
+      },
+      "points_against": {
+        "agent_bjarni": 2744,
+        "agent_dual": 3
+      },
+      "points_for": {
+        "agent_bjarni": 3,
+        "agent_dual": 2744
+      },
+      "wins": {
+        "agent_bjarni": 3,
+        "agent_dual": 997
+      }
+    },
+    "agent_bjarni||agent_dual_final": {
+      "a": "agent_bjarni",
+      "b": "agent_dual_final",
+      "games": 1000,
+      "losses": {
+        "agent_bjarni": 1000,
+        "agent_dual_final": 0
+      },
+      "points_against": {
+        "agent_bjarni": 2628,
+        "agent_dual_final": 0
+      },
+      "points_for": {
+        "agent_bjarni": 0,
+        "agent_dual_final": 2628
+      },
+      "wins": {
+        "agent_bjarni": 0,
+        "agent_dual_final": 1000
+      }
+    },
+    "agent_bjarni||agent_dual_observer": {
+      "a": "agent_bjarni",
+      "b": "agent_dual_observer",
+      "games": 1000,
+      "losses": {
+        "agent_bjarni": 1000,
+        "agent_dual_observer": 0
+      },
+      "points_against": {
+        "agent_bjarni": 2689,
+        "agent_dual_observer": 0
+      },
+      "points_for": {
+        "agent_bjarni": 0,
+        "agent_dual_observer": 2689
+      },
+      "wins": {
+        "agent_bjarni": 0,
+        "agent_dual_observer": 1000
+      }
+    },
+    "agent_bjarni||agent_encoder_dropout": {
+      "a": "agent_bjarni",
+      "b": "agent_encoder_dropout",
+      "games": 1000,
+      "losses": {
+        "agent_bjarni": 223,
+        "agent_encoder_dropout": 777
+      },
+      "points_against": {
+        "agent_bjarni": 417,
+        "agent_encoder_dropout": 1543
+      },
+      "points_for": {
+        "agent_bjarni": 1543,
+        "agent_encoder_dropout": 417
+      },
+      "wins": {
+        "agent_bjarni": 777,
+        "agent_encoder_dropout": 223
+      }
+    },
+    "agent_bjarni||agent_group5_submit": {
+      "a": "agent_bjarni",
+      "b": "agent_group5_submit",
+      "games": 1000,
+      "losses": {
+        "agent_bjarni": 1000,
+        "agent_group5_submit": 0
+      },
+      "points_against": {
+        "agent_bjarni": 2579,
+        "agent_group5_submit": 0
+      },
+      "points_for": {
+        "agent_bjarni": 0,
+        "agent_group5_submit": 2579
+      },
+      "wins": {
+        "agent_bjarni": 0,
+        "agent_group5_submit": 1000
+      }
+    },
+    "agent_bjarni||agent_micro": {
+      "a": "agent_bjarni",
+      "b": "agent_micro",
+      "games": 1000,
+      "losses": {
+        "agent_bjarni": 963,
+        "agent_micro": 37
+      },
+      "points_against": {
+        "agent_bjarni": 2138,
+        "agent_micro": 40
+      },
+      "points_for": {
+        "agent_bjarni": 40,
+        "agent_micro": 2138
+      },
+      "wins": {
+        "agent_bjarni": 37,
+        "agent_micro": 963
+      }
+    },
+    "agent_bjarni||agent_neural_plain": {
+      "a": "agent_bjarni",
+      "b": "agent_neural_plain",
+      "games": 1000,
+      "losses": {
+        "agent_bjarni": 508,
+        "agent_neural_plain": 492
+      },
+      "points_against": {
+        "agent_bjarni": 1239,
+        "agent_neural_plain": 902
+      },
+      "points_for": {
+        "agent_bjarni": 902,
+        "agent_neural_plain": 1239
+      },
+      "wins": {
+        "agent_bjarni": 492,
+        "agent_neural_plain": 508
+      }
+    },
+    "agent_bjarni||agent_ppo": {
+      "a": "agent_bjarni",
+      "b": "agent_ppo",
+      "games": 1000,
+      "losses": {
+        "agent_bjarni": 999,
+        "agent_ppo": 1
+      },
+      "points_against": {
+        "agent_bjarni": 2522,
+        "agent_ppo": 1
+      },
+      "points_for": {
+        "agent_bjarni": 1,
+        "agent_ppo": 2522
+      },
+      "wins": {
+        "agent_bjarni": 1,
+        "agent_ppo": 999
+      }
+    },
+    "agent_bjarni||agent_sarsa": {
+      "a": "agent_bjarni",
+      "b": "agent_sarsa",
+      "games": 1000,
+      "losses": {
+        "agent_bjarni": 168,
+        "agent_sarsa": 832
+      },
+      "points_against": {
+        "agent_bjarni": 273,
+        "agent_sarsa": 1730
+      },
+      "points_for": {
+        "agent_bjarni": 1730,
+        "agent_sarsa": 273
+      },
+      "wins": {
+        "agent_bjarni": 832,
+        "agent_sarsa": 168
+      }
+    },
+    "agent_bjarni||agent_tesauro_relu": {
+      "a": "agent_bjarni",
+      "b": "agent_tesauro_relu",
+      "games": 1000,
+      "losses": {
+        "agent_bjarni": 999,
+        "agent_tesauro_relu": 1
+      },
+      "points_against": {
+        "agent_bjarni": 2613,
+        "agent_tesauro_relu": 1
+      },
+      "points_for": {
+        "agent_bjarni": 1,
+        "agent_tesauro_relu": 2613
+      },
+      "wins": {
+        "agent_bjarni": 1,
+        "agent_tesauro_relu": 999
+      }
+    },
+    "agent_bjarni||agent_transformer": {
+      "a": "agent_bjarni",
+      "b": "agent_transformer",
+      "games": 1000,
+      "losses": {
+        "agent_bjarni": 1000,
+        "agent_transformer": 0
+      },
+      "points_against": {
+        "agent_bjarni": 2666,
+        "agent_transformer": 0
+      },
+      "points_for": {
+        "agent_bjarni": 0,
+        "agent_transformer": 2666
+      },
+      "wins": {
+        "agent_bjarni": 0,
+        "agent_transformer": 1000
+      }
+    },
+    "agent_bjarni||gnubg_player": {
+      "a": "agent_bjarni",
+      "b": "gnubg_player",
+      "games": 1000,
+      "losses": {
+        "agent_bjarni": 1000,
+        "gnubg_player": 0
+      },
+      "points_against": {
+        "agent_bjarni": 2800,
+        "gnubg_player": 0
+      },
+      "points_for": {
+        "agent_bjarni": 0,
+        "gnubg_player": 2800
+      },
+      "wins": {
+        "agent_bjarni": 0,
+        "gnubg_player": 1000
+      }
+    },
+    "agent_bjarni||pubeval_player": {
+      "a": "agent_bjarni",
+      "b": "pubeval_player",
+      "games": 1000,
+      "losses": {
+        "agent_bjarni": 998,
+        "pubeval_player": 2
+      },
+      "points_against": {
+        "agent_bjarni": 2643,
+        "pubeval_player": 2
+      },
+      "points_for": {
+        "agent_bjarni": 2,
+        "pubeval_player": 2643
+      },
+      "wins": {
+        "agent_bjarni": 2,
+        "pubeval_player": 998
+      }
+    },
+    "agent_bjarni||random_player": {
+      "a": "agent_bjarni",
+      "b": "random_player",
+      "games": 1000,
+      "losses": {
+        "agent_bjarni": 9,
+        "random_player": 991
+      },
+      "points_against": {
+        "agent_bjarni": 20,
+        "random_player": 2803
+      },
+      "points_for": {
+        "agent_bjarni": 2803,
+        "random_player": 20
+      },
+      "wins": {
+        "agent_bjarni": 991,
+        "random_player": 9
+      }
+    },
+    "agent_dropout||agent_dual": {
+      "a": "agent_dropout",
+      "b": "agent_dual",
+      "games": 1000,
+      "losses": {
+        "agent_dropout": 439,
+        "agent_dual": 561
+      },
+      "points_against": {
+        "agent_dropout": 930,
+        "agent_dual": 874
+      },
+      "points_for": {
+        "agent_dropout": 874,
+        "agent_dual": 930
+      },
+      "wins": {
+        "agent_dropout": 561,
+        "agent_dual": 439
+      }
+    },
+    "agent_dropout||agent_dual_final": {
+      "a": "agent_dropout",
+      "b": "agent_dual_final",
+      "games": 1000,
+      "losses": {
+        "agent_dropout": 510,
+        "agent_dual_final": 490
+      },
+      "points_against": {
+        "agent_dropout": 956,
+        "agent_dual_final": 758
+      },
+      "points_for": {
+        "agent_dropout": 758,
+        "agent_dual_final": 956
+      },
+      "wins": {
+        "agent_dropout": 490,
+        "agent_dual_final": 510
+      }
+    },
+    "agent_dropout||agent_dual_observer": {
+      "a": "agent_dropout",
+      "b": "agent_dual_observer",
+      "games": 1000,
+      "losses": {
+        "agent_dropout": 493,
+        "agent_dual_observer": 507
+      },
+      "points_against": {
+        "agent_dropout": 985,
+        "agent_dual_observer": 753
+      },
+      "points_for": {
+        "agent_dropout": 753,
+        "agent_dual_observer": 985
+      },
+      "wins": {
+        "agent_dropout": 507,
+        "agent_dual_observer": 493
+      }
+    },
+    "agent_dropout||agent_encoder_dropout": {
+      "a": "agent_dropout",
+      "b": "agent_encoder_dropout",
+      "games": 1000,
+      "losses": {
+        "agent_dropout": 3,
+        "agent_encoder_dropout": 997
+      },
+      "points_against": {
+        "agent_dropout": 3,
+        "agent_encoder_dropout": 1927
+      },
+      "points_for": {
+        "agent_dropout": 1927,
+        "agent_encoder_dropout": 3
+      },
+      "wins": {
+        "agent_dropout": 997,
+        "agent_encoder_dropout": 3
+      }
+    },
+    "agent_dropout||agent_group5_submit": {
+      "a": "agent_dropout",
+      "b": "agent_group5_submit",
+      "games": 1000,
+      "losses": {
+        "agent_dropout": 567,
+        "agent_group5_submit": 433
+      },
+      "points_against": {
+        "agent_dropout": 1033,
+        "agent_group5_submit": 650
+      },
+      "points_for": {
+        "agent_dropout": 650,
+        "agent_group5_submit": 1033
+      },
+      "wins": {
+        "agent_dropout": 433,
+        "agent_group5_submit": 567
+      }
+    },
+    "agent_dropout||agent_micro": {
+      "a": "agent_dropout",
+      "b": "agent_micro",
+      "games": 1000,
+      "losses": {
+        "agent_dropout": 220,
+        "agent_micro": 780
+      },
+      "points_against": {
+        "agent_dropout": 318,
+        "agent_micro": 1063
+      },
+      "points_for": {
+        "agent_dropout": 1063,
+        "agent_micro": 318
+      },
+      "wins": {
+        "agent_dropout": 780,
+        "agent_micro": 220
+      }
+    },
+    "agent_dropout||agent_neural_plain": {
+      "a": "agent_dropout",
+      "b": "agent_neural_plain",
+      "games": 1000,
+      "losses": {
+        "agent_dropout": 1,
+        "agent_neural_plain": 999
+      },
+      "points_against": {
+        "agent_dropout": 1,
+        "agent_neural_plain": 1964
+      },
+      "points_for": {
+        "agent_dropout": 1964,
+        "agent_neural_plain": 1
+      },
+      "wins": {
+        "agent_dropout": 999,
+        "agent_neural_plain": 1
+      }
+    },
+    "agent_dropout||agent_ppo": {
+      "a": "agent_dropout",
+      "b": "agent_ppo",
+      "games": 1000,
+      "losses": {
+        "agent_dropout": 516,
+        "agent_ppo": 484
+      },
+      "points_against": {
+        "agent_dropout": 858,
+        "agent_ppo": 660
+      },
+      "points_for": {
+        "agent_dropout": 660,
+        "agent_ppo": 858
+      },
+      "wins": {
+        "agent_dropout": 484,
+        "agent_ppo": 516
+      }
+    },
+    "agent_dropout||agent_sarsa": {
+      "a": "agent_dropout",
+      "b": "agent_sarsa",
+      "games": 1000,
+      "losses": {
+        "agent_dropout": 2,
+        "agent_sarsa": 998
+      },
+      "points_against": {
+        "agent_dropout": 3,
+        "agent_sarsa": 1760
+      },
+      "points_for": {
+        "agent_dropout": 1760,
+        "agent_sarsa": 3
+      },
+      "wins": {
+        "agent_dropout": 998,
+        "agent_sarsa": 2
+      }
+    },
+    "agent_dropout||agent_tesauro_relu": {
+      "a": "agent_dropout",
+      "b": "agent_tesauro_relu",
+      "games": 1000,
+      "losses": {
+        "agent_dropout": 550,
+        "agent_tesauro_relu": 450
+      },
+      "points_against": {
+        "agent_dropout": 1044,
+        "agent_tesauro_relu": 679
+      },
+      "points_for": {
+        "agent_dropout": 679,
+        "agent_tesauro_relu": 1044
+      },
+      "wins": {
+        "agent_dropout": 450,
+        "agent_tesauro_relu": 550
+      }
+    },
+    "agent_dropout||agent_transformer": {
+      "a": "agent_dropout",
+      "b": "agent_transformer",
+      "games": 1000,
+      "losses": {
+        "agent_dropout": 550,
+        "agent_transformer": 450
+      },
+      "points_against": {
+        "agent_dropout": 960,
+        "agent_transformer": 667
+      },
+      "points_for": {
+        "agent_dropout": 667,
+        "agent_transformer": 960
+      },
+      "wins": {
+        "agent_dropout": 450,
+        "agent_transformer": 550
+      }
+    },
+    "agent_dropout||gnubg_player": {
+      "a": "agent_dropout",
+      "b": "gnubg_player",
+      "games": 1000,
+      "losses": {
+        "agent_dropout": 581,
+        "gnubg_player": 419
+      },
+      "points_against": {
+        "agent_dropout": 1127,
+        "gnubg_player": 475
+      },
+      "points_for": {
+        "agent_dropout": 475,
+        "gnubg_player": 1127
+      },
+      "wins": {
+        "agent_dropout": 419,
+        "gnubg_player": 581
+      }
+    },
+    "agent_dropout||pubeval_player": {
+      "a": "agent_dropout",
+      "b": "pubeval_player",
+      "games": 1000,
+      "losses": {
+        "agent_dropout": 358,
+        "pubeval_player": 642
+      },
+      "points_against": {
+        "agent_dropout": 761,
+        "pubeval_player": 739
+      },
+      "points_for": {
+        "agent_dropout": 739,
+        "pubeval_player": 761
+      },
+      "wins": {
+        "agent_dropout": 642,
+        "pubeval_player": 358
+      }
+    },
+    "agent_dropout||random_player": {
+      "a": "agent_dropout",
+      "b": "random_player",
+      "games": 1000,
+      "losses": {
+        "agent_dropout": 0,
+        "random_player": 1000
+      },
+      "points_against": {
+        "agent_dropout": 0,
+        "random_player": 2209
+      },
+      "points_for": {
+        "agent_dropout": 2209,
+        "random_player": 0
+      },
+      "wins": {
+        "agent_dropout": 1000,
+        "random_player": 0
+      }
+    },
+    "agent_dual_final||agent_dual_observer": {
+      "a": "agent_dual_final",
+      "b": "agent_dual_observer",
+      "games": 1000,
+      "losses": {
+        "agent_dual_final": 516,
+        "agent_dual_observer": 484
+      },
+      "points_against": {
+        "agent_dual_final": 1002,
+        "agent_dual_observer": 809
+      },
+      "points_for": {
+        "agent_dual_final": 809,
+        "agent_dual_observer": 1002
+      },
+      "wins": {
+        "agent_dual_final": 484,
+        "agent_dual_observer": 516
+      }
+    },
+    "agent_dual_final||agent_encoder_dropout": {
+      "a": "agent_dual_final",
+      "b": "agent_encoder_dropout",
+      "games": 1000,
+      "losses": {
+        "agent_dual_final": 3,
+        "agent_encoder_dropout": 997
+      },
+      "points_against": {
+        "agent_dual_final": 3,
+        "agent_encoder_dropout": 2334
+      },
+      "points_for": {
+        "agent_dual_final": 2334,
+        "agent_encoder_dropout": 3
+      },
+      "wins": {
+        "agent_dual_final": 997,
+        "agent_encoder_dropout": 3
+      }
+    },
+    "agent_dual_final||agent_group5_submit": {
+      "a": "agent_dual_final",
+      "b": "agent_group5_submit",
+      "games": 1000,
+      "losses": {
+        "agent_dual_final": 559,
+        "agent_group5_submit": 441
+      },
+      "points_against": {
+        "agent_dual_final": 869,
+        "agent_group5_submit": 737
+      },
+      "points_for": {
+        "agent_dual_final": 737,
+        "agent_group5_submit": 869
+      },
+      "wins": {
+        "agent_dual_final": 441,
+        "agent_group5_submit": 559
+      }
+    },
+    "agent_dual_final||agent_micro": {
+      "a": "agent_dual_final",
+      "b": "agent_micro",
+      "games": 1000,
+      "losses": {
+        "agent_dual_final": 181,
+        "agent_micro": 819
+      },
+      "points_against": {
+        "agent_dual_final": 217,
+        "agent_micro": 1206
+      },
+      "points_for": {
+        "agent_dual_final": 1206,
+        "agent_micro": 217
+      },
+      "wins": {
+        "agent_dual_final": 819,
+        "agent_micro": 181
+      }
+    },
+    "agent_dual_final||agent_neural_plain": {
+      "a": "agent_dual_final",
+      "b": "agent_neural_plain",
+      "games": 1000,
+      "losses": {
+        "agent_dual_final": 0,
+        "agent_neural_plain": 1000
+      },
+      "points_against": {
+        "agent_dual_final": 0,
+        "agent_neural_plain": 2439
+      },
+      "points_for": {
+        "agent_dual_final": 2439,
+        "agent_neural_plain": 0
+      },
+      "wins": {
+        "agent_dual_final": 1000,
+        "agent_neural_plain": 0
+      }
+    },
+    "agent_dual_final||agent_ppo": {
+      "a": "agent_dual_final",
+      "b": "agent_ppo",
+      "games": 1000,
+      "losses": {
+        "agent_dual_final": 572,
+        "agent_ppo": 428
+      },
+      "points_against": {
+        "agent_dual_final": 958,
+        "agent_ppo": 642
+      },
+      "points_for": {
+        "agent_dual_final": 642,
+        "agent_ppo": 958
+      },
+      "wins": {
+        "agent_dual_final": 428,
+        "agent_ppo": 572
+      }
+    },
+    "agent_dual_final||agent_sarsa": {
+      "a": "agent_dual_final",
+      "b": "agent_sarsa",
+      "games": 1000,
+      "losses": {
+        "agent_dual_final": 3,
+        "agent_sarsa": 997
+      },
+      "points_against": {
+        "agent_dual_final": 5,
+        "agent_sarsa": 2203
+      },
+      "points_for": {
+        "agent_dual_final": 2203,
+        "agent_sarsa": 5
+      },
+      "wins": {
+        "agent_dual_final": 997,
+        "agent_sarsa": 3
+      }
+    },
+    "agent_dual_final||agent_tesauro_relu": {
+      "a": "agent_dual_final",
+      "b": "agent_tesauro_relu",
+      "games": 1000,
+      "losses": {
+        "agent_dual_final": 541,
+        "agent_tesauro_relu": 459
+      },
+      "points_against": {
+        "agent_dual_final": 968,
+        "agent_tesauro_relu": 777
+      },
+      "points_for": {
+        "agent_dual_final": 777,
+        "agent_tesauro_relu": 968
+      },
+      "wins": {
+        "agent_dual_final": 459,
+        "agent_tesauro_relu": 541
+      }
+    },
+    "agent_dual_final||agent_transformer": {
+      "a": "agent_dual_final",
+      "b": "agent_transformer",
+      "games": 1000,
+      "losses": {
+        "agent_dual_final": 590,
+        "agent_transformer": 410
+      },
+      "points_against": {
+        "agent_dual_final": 1019,
+        "agent_transformer": 668
+      },
+      "points_for": {
+        "agent_dual_final": 668,
+        "agent_transformer": 1019
+      },
+      "wins": {
+        "agent_dual_final": 410,
+        "agent_transformer": 590
+      }
+    },
+    "agent_dual_final||gnubg_player": {
+      "a": "agent_dual_final",
+      "b": "gnubg_player",
+      "games": 1000,
+      "losses": {
+        "agent_dual_final": 568,
+        "gnubg_player": 432
+      },
+      "points_against": {
+        "agent_dual_final": 930,
+        "gnubg_player": 535
+      },
+      "points_for": {
+        "agent_dual_final": 535,
+        "gnubg_player": 930
+      },
+      "wins": {
+        "agent_dual_final": 432,
+        "gnubg_player": 568
+      }
+    },
+    "agent_dual_final||pubeval_player": {
+      "a": "agent_dual_final",
+      "b": "pubeval_player",
+      "games": 1000,
+      "losses": {
+        "agent_dual_final": 314,
+        "pubeval_player": 686
+      },
+      "points_against": {
+        "agent_dual_final": 542,
+        "pubeval_player": 842
+      },
+      "points_for": {
+        "agent_dual_final": 842,
+        "pubeval_player": 542
+      },
+      "wins": {
+        "agent_dual_final": 686,
+        "pubeval_player": 314
+      }
+    },
+    "agent_dual_final||random_player": {
+      "a": "agent_dual_final",
+      "b": "random_player",
+      "games": 1000,
+      "losses": {
+        "agent_dual_final": 0,
+        "random_player": 1000
+      },
+      "points_against": {
+        "agent_dual_final": 0,
+        "random_player": 2403
+      },
+      "points_for": {
+        "agent_dual_final": 2403,
+        "random_player": 0
+      },
+      "wins": {
+        "agent_dual_final": 1000,
+        "random_player": 0
+      }
+    },
+    "agent_dual_observer||agent_encoder_dropout": {
+      "a": "agent_dual_observer",
+      "b": "agent_encoder_dropout",
+      "games": 1000,
+      "losses": {
+        "agent_dual_observer": 0,
+        "agent_encoder_dropout": 1000
+      },
+      "points_against": {
+        "agent_dual_observer": 0,
+        "agent_encoder_dropout": 2454
+      },
+      "points_for": {
+        "agent_dual_observer": 2454,
+        "agent_encoder_dropout": 0
+      },
+      "wins": {
+        "agent_dual_observer": 1000,
+        "agent_encoder_dropout": 0
+      }
+    },
+    "agent_dual_observer||agent_group5_submit": {
+      "a": "agent_dual_observer",
+      "b": "agent_group5_submit",
+      "games": 1000,
+      "losses": {
+        "agent_dual_observer": 589,
+        "agent_group5_submit": 411
+      },
+      "points_against": {
+        "agent_dual_observer": 890,
+        "agent_group5_submit": 696
+      },
+      "points_for": {
+        "agent_dual_observer": 696,
+        "agent_group5_submit": 890
+      },
+      "wins": {
+        "agent_dual_observer": 411,
+        "agent_group5_submit": 589
+      }
+    },
+    "agent_dual_observer||agent_micro": {
+      "a": "agent_dual_observer",
+      "b": "agent_micro",
+      "games": 1000,
+      "losses": {
+        "agent_dual_observer": 146,
+        "agent_micro": 854
+      },
+      "points_against": {
+        "agent_dual_observer": 184,
+        "agent_micro": 1411
+      },
+      "points_for": {
+        "agent_dual_observer": 1411,
+        "agent_micro": 184
+      },
+      "wins": {
+        "agent_dual_observer": 854,
+        "agent_micro": 146
+      }
+    },
+    "agent_dual_observer||agent_neural_plain": {
+      "a": "agent_dual_observer",
+      "b": "agent_neural_plain",
+      "games": 1000,
+      "losses": {
+        "agent_dual_observer": 2,
+        "agent_neural_plain": 998
+      },
+      "points_against": {
+        "agent_dual_observer": 2,
+        "agent_neural_plain": 2344
+      },
+      "points_for": {
+        "agent_dual_observer": 2344,
+        "agent_neural_plain": 2
+      },
+      "wins": {
+        "agent_dual_observer": 998,
+        "agent_neural_plain": 2
+      }
+    },
+    "agent_dual_observer||agent_ppo": {
+      "a": "agent_dual_observer",
+      "b": "agent_ppo",
+      "games": 1000,
+      "losses": {
+        "agent_dual_observer": 535,
+        "agent_ppo": 465
+      },
+      "points_against": {
+        "agent_dual_observer": 828,
+        "agent_ppo": 724
+      },
+      "points_for": {
+        "agent_dual_observer": 724,
+        "agent_ppo": 828
+      },
+      "wins": {
+        "agent_dual_observer": 465,
+        "agent_ppo": 535
+      }
+    },
+    "agent_dual_observer||agent_sarsa": {
+      "a": "agent_dual_observer",
+      "b": "agent_sarsa",
+      "games": 1000,
+      "losses": {
+        "agent_dual_observer": 2,
+        "agent_sarsa": 998
+      },
+      "points_against": {
+        "agent_dual_observer": 2,
+        "agent_sarsa": 2203
+      },
+      "points_for": {
+        "agent_dual_observer": 2203,
+        "agent_sarsa": 2
+      },
+      "wins": {
+        "agent_dual_observer": 998,
+        "agent_sarsa": 2
+      }
+    },
+    "agent_dual_observer||agent_tesauro_relu": {
+      "a": "agent_dual_observer",
+      "b": "agent_tesauro_relu",
+      "games": 1000,
+      "losses": {
+        "agent_dual_observer": 518,
+        "agent_tesauro_relu": 482
+      },
+      "points_against": {
+        "agent_dual_observer": 829,
+        "agent_tesauro_relu": 820
+      },
+      "points_for": {
+        "agent_dual_observer": 820,
+        "agent_tesauro_relu": 829
+      },
+      "wins": {
+        "agent_dual_observer": 482,
+        "agent_tesauro_relu": 518
+      }
+    },
+    "agent_dual_observer||agent_transformer": {
+      "a": "agent_dual_observer",
+      "b": "agent_transformer",
+      "games": 1000,
+      "losses": {
+        "agent_dual_observer": 567,
+        "agent_transformer": 433
+      },
+      "points_against": {
+        "agent_dual_observer": 846,
+        "agent_transformer": 728
+      },
+      "points_for": {
+        "agent_dual_observer": 728,
+        "agent_transformer": 846
+      },
+      "wins": {
+        "agent_dual_observer": 433,
+        "agent_transformer": 567
+      }
+    },
+    "agent_dual_observer||gnubg_player": {
+      "a": "agent_dual_observer",
+      "b": "gnubg_player",
+      "games": 1000,
+      "losses": {
+        "agent_dual_observer": 582,
+        "gnubg_player": 418
+      },
+      "points_against": {
+        "agent_dual_observer": 950,
+        "gnubg_player": 527
+      },
+      "points_for": {
+        "agent_dual_observer": 527,
+        "gnubg_player": 950
+      },
+      "wins": {
+        "agent_dual_observer": 418,
+        "gnubg_player": 582
+      }
+    },
+    "agent_dual_observer||pubeval_player": {
+      "a": "agent_dual_observer",
+      "b": "pubeval_player",
+      "games": 1000,
+      "losses": {
+        "agent_dual_observer": 283,
+        "pubeval_player": 717
+      },
+      "points_against": {
+        "agent_dual_observer": 504,
+        "pubeval_player": 914
+      },
+      "points_for": {
+        "agent_dual_observer": 914,
+        "pubeval_player": 504
+      },
+      "wins": {
+        "agent_dual_observer": 717,
+        "pubeval_player": 283
+      }
+    },
+    "agent_dual_observer||random_player": {
+      "a": "agent_dual_observer",
+      "b": "random_player",
+      "games": 1000,
+      "losses": {
+        "agent_dual_observer": 0,
+        "random_player": 1000
+      },
+      "points_against": {
+        "agent_dual_observer": 0,
+        "random_player": 2541
+      },
+      "points_for": {
+        "agent_dual_observer": 2541,
+        "random_player": 0
+      },
+      "wins": {
+        "agent_dual_observer": 1000,
+        "random_player": 0
+      }
+    },
+    "agent_dual||agent_dual_final": {
+      "a": "agent_dual",
+      "b": "agent_dual_final",
+      "games": 1000,
+      "losses": {
+        "agent_dual": 589,
+        "agent_dual_final": 411
+      },
+      "points_against": {
+        "agent_dual": 1013,
+        "agent_dual_final": 770
+      },
+      "points_for": {
+        "agent_dual": 770,
+        "agent_dual_final": 1013
+      },
+      "wins": {
+        "agent_dual": 411,
+        "agent_dual_final": 589
+      }
+    },
+    "agent_dual||agent_dual_observer": {
+      "a": "agent_dual",
+      "b": "agent_dual_observer",
+      "games": 1000,
+      "losses": {
+        "agent_dual": 600,
+        "agent_dual_observer": 400
+      },
+      "points_against": {
+        "agent_dual": 1058,
+        "agent_dual_observer": 718
+      },
+      "points_for": {
+        "agent_dual": 718,
+        "agent_dual_observer": 1058
+      },
+      "wins": {
+        "agent_dual": 400,
+        "agent_dual_observer": 600
+      }
+    },
+    "agent_dual||agent_encoder_dropout": {
+      "a": "agent_dual",
+      "b": "agent_encoder_dropout",
+      "games": 1000,
+      "losses": {
+        "agent_dual": 1,
+        "agent_encoder_dropout": 999
+      },
+      "points_against": {
+        "agent_dual": 1,
+        "agent_encoder_dropout": 2261
+      },
+      "points_for": {
+        "agent_dual": 2261,
+        "agent_encoder_dropout": 1
+      },
+      "wins": {
+        "agent_dual": 999,
+        "agent_encoder_dropout": 1
+      }
+    },
+    "agent_dual||agent_group5_submit": {
+      "a": "agent_dual",
+      "b": "agent_group5_submit",
+      "games": 1000,
+      "losses": {
+        "agent_dual": 701,
+        "agent_group5_submit": 299
+      },
+      "points_against": {
+        "agent_dual": 1109,
+        "agent_group5_submit": 504
+      },
+      "points_for": {
+        "agent_dual": 504,
+        "agent_group5_submit": 1109
+      },
+      "wins": {
+        "agent_dual": 299,
+        "agent_group5_submit": 701
+      }
+    },
+    "agent_dual||agent_micro": {
+      "a": "agent_dual",
+      "b": "agent_micro",
+      "games": 1000,
+      "losses": {
+        "agent_dual": 209,
+        "agent_micro": 791
+      },
+      "points_against": {
+        "agent_dual": 256,
+        "agent_micro": 1395
+      },
+      "points_for": {
+        "agent_dual": 1395,
+        "agent_micro": 256
+      },
+      "wins": {
+        "agent_dual": 791,
+        "agent_micro": 209
+      }
+    },
+    "agent_dual||agent_neural_plain": {
+      "a": "agent_dual",
+      "b": "agent_neural_plain",
+      "games": 1000,
+      "losses": {
+        "agent_dual": 0,
+        "agent_neural_plain": 1000
+      },
+      "points_against": {
+        "agent_dual": 0,
+        "agent_neural_plain": 2390
+      },
+      "points_for": {
+        "agent_dual": 2390,
+        "agent_neural_plain": 0
+      },
+      "wins": {
+        "agent_dual": 1000,
+        "agent_neural_plain": 0
+      }
+    },
+    "agent_dual||agent_ppo": {
+      "a": "agent_dual",
+      "b": "agent_ppo",
+      "games": 1000,
+      "losses": {
+        "agent_dual": 663,
+        "agent_ppo": 337
+      },
+      "points_against": {
+        "agent_dual": 948,
+        "agent_ppo": 541
+      },
+      "points_for": {
+        "agent_dual": 541,
+        "agent_ppo": 948
+      },
+      "wins": {
+        "agent_dual": 337,
+        "agent_ppo": 663
+      }
+    },
+    "agent_dual||agent_sarsa": {
+      "a": "agent_dual",
+      "b": "agent_sarsa",
+      "games": 1000,
+      "losses": {
+        "agent_dual": 4,
+        "agent_sarsa": 996
+      },
+      "points_against": {
+        "agent_dual": 4,
+        "agent_sarsa": 2372
+      },
+      "points_for": {
+        "agent_dual": 2372,
+        "agent_sarsa": 4
+      },
+      "wins": {
+        "agent_dual": 996,
+        "agent_sarsa": 4
+      }
+    },
+    "agent_dual||agent_tesauro_relu": {
+      "a": "agent_dual",
+      "b": "agent_tesauro_relu",
+      "games": 1000,
+      "losses": {
+        "agent_dual": 653,
+        "agent_tesauro_relu": 347
+      },
+      "points_against": {
+        "agent_dual": 1090,
+        "agent_tesauro_relu": 674
+      },
+      "points_for": {
+        "agent_dual": 674,
+        "agent_tesauro_relu": 1090
+      },
+      "wins": {
+        "agent_dual": 347,
+        "agent_tesauro_relu": 653
+      }
+    },
+    "agent_dual||agent_transformer": {
+      "a": "agent_dual",
+      "b": "agent_transformer",
+      "games": 1000,
+      "losses": {
+        "agent_dual": 653,
+        "agent_transformer": 347
+      },
+      "points_against": {
+        "agent_dual": 999,
+        "agent_transformer": 576
+      },
+      "points_for": {
+        "agent_dual": 576,
+        "agent_transformer": 999
+      },
+      "wins": {
+        "agent_dual": 347,
+        "agent_transformer": 653
+      }
+    },
+    "agent_dual||gnubg_player": {
+      "a": "agent_dual",
+      "b": "gnubg_player",
+      "games": 1000,
+      "losses": {
+        "agent_dual": 699,
+        "gnubg_player": 301
+      },
+      "points_against": {
+        "agent_dual": 1208,
+        "gnubg_player": 384
+      },
+      "points_for": {
+        "agent_dual": 384,
+        "gnubg_player": 1208
+      },
+      "wins": {
+        "agent_dual": 301,
+        "gnubg_player": 699
+      }
+    },
+    "agent_dual||pubeval_player": {
+      "a": "agent_dual",
+      "b": "pubeval_player",
+      "games": 1000,
+      "losses": {
+        "agent_dual": 417,
+        "pubeval_player": 583
+      },
+      "points_against": {
+        "agent_dual": 752,
+        "pubeval_player": 764
+      },
+      "points_for": {
+        "agent_dual": 764,
+        "pubeval_player": 752
+      },
+      "wins": {
+        "agent_dual": 583,
+        "pubeval_player": 417
+      }
+    },
+    "agent_dual||random_player": {
+      "a": "agent_dual",
+      "b": "random_player",
+      "games": 1000,
+      "losses": {
+        "agent_dual": 0,
+        "random_player": 1000
+      },
+      "points_against": {
+        "agent_dual": 0,
+        "random_player": 2641
+      },
+      "points_for": {
+        "agent_dual": 2641,
+        "random_player": 0
+      },
+      "wins": {
+        "agent_dual": 1000,
+        "random_player": 0
+      }
+    },
+    "agent_encoder_dropout||agent_group5_submit": {
+      "a": "agent_encoder_dropout",
+      "b": "agent_group5_submit",
+      "games": 1000,
+      "losses": {
+        "agent_encoder_dropout": 999,
+        "agent_group5_submit": 1
+      },
+      "points_against": {
+        "agent_encoder_dropout": 1982,
+        "agent_group5_submit": 1
+      },
+      "points_for": {
+        "agent_encoder_dropout": 1,
+        "agent_group5_submit": 1982
+      },
+      "wins": {
+        "agent_encoder_dropout": 1,
+        "agent_group5_submit": 999
+      }
+    },
+    "agent_encoder_dropout||agent_micro": {
+      "a": "agent_encoder_dropout",
+      "b": "agent_micro",
+      "games": 1000,
+      "losses": {
+        "agent_encoder_dropout": 997,
+        "agent_micro": 3
+      },
+      "points_against": {
+        "agent_encoder_dropout": 2384,
+        "agent_micro": 3
+      },
+      "points_for": {
+        "agent_encoder_dropout": 3,
+        "agent_micro": 2384
+      },
+      "wins": {
+        "agent_encoder_dropout": 3,
+        "agent_micro": 997
+      }
+    },
+    "agent_encoder_dropout||agent_neural_plain": {
+      "a": "agent_encoder_dropout",
+      "b": "agent_neural_plain",
+      "games": 1000,
+      "losses": {
+        "agent_encoder_dropout": 614,
+        "agent_neural_plain": 386
+      },
+      "points_against": {
+        "agent_encoder_dropout": 977,
+        "agent_neural_plain": 508
+      },
+      "points_for": {
+        "agent_encoder_dropout": 508,
+        "agent_neural_plain": 977
+      },
+      "wins": {
+        "agent_encoder_dropout": 386,
+        "agent_neural_plain": 614
+      }
+    },
+    "agent_encoder_dropout||agent_ppo": {
+      "a": "agent_encoder_dropout",
+      "b": "agent_ppo",
+      "games": 1000,
+      "losses": {
+        "agent_encoder_dropout": 999,
+        "agent_ppo": 1
+      },
+      "points_against": {
+        "agent_encoder_dropout": 2353,
+        "agent_ppo": 1
+      },
+      "points_for": {
+        "agent_encoder_dropout": 1,
+        "agent_ppo": 2353
+      },
+      "wins": {
+        "agent_encoder_dropout": 1,
+        "agent_ppo": 999
+      }
+    },
+    "agent_encoder_dropout||agent_sarsa": {
+      "a": "agent_encoder_dropout",
+      "b": "agent_sarsa",
+      "games": 1000,
+      "losses": {
+        "agent_encoder_dropout": 293,
+        "agent_sarsa": 707
+      },
+      "points_against": {
+        "agent_encoder_dropout": 326,
+        "agent_sarsa": 881
+      },
+      "points_for": {
+        "agent_encoder_dropout": 881,
+        "agent_sarsa": 326
+      },
+      "wins": {
+        "agent_encoder_dropout": 707,
+        "agent_sarsa": 293
+      }
+    },
+    "agent_encoder_dropout||agent_tesauro_relu": {
+      "a": "agent_encoder_dropout",
+      "b": "agent_tesauro_relu",
+      "games": 1000,
+      "losses": {
+        "agent_encoder_dropout": 998,
+        "agent_tesauro_relu": 2
+      },
+      "points_against": {
+        "agent_encoder_dropout": 2085,
+        "agent_tesauro_relu": 2
+      },
+      "points_for": {
+        "agent_encoder_dropout": 2,
+        "agent_tesauro_relu": 2085
+      },
+      "wins": {
+        "agent_encoder_dropout": 2,
+        "agent_tesauro_relu": 998
+      }
+    },
+    "agent_encoder_dropout||agent_transformer": {
+      "a": "agent_encoder_dropout",
+      "b": "agent_transformer",
+      "games": 1000,
+      "losses": {
+        "agent_encoder_dropout": 998,
+        "agent_transformer": 2
+      },
+      "points_against": {
+        "agent_encoder_dropout": 2074,
+        "agent_transformer": 2
+      },
+      "points_for": {
+        "agent_encoder_dropout": 2,
+        "agent_transformer": 2074
+      },
+      "wins": {
+        "agent_encoder_dropout": 2,
+        "agent_transformer": 998
+      }
+    },
+    "agent_encoder_dropout||gnubg_player": {
+      "a": "agent_encoder_dropout",
+      "b": "gnubg_player",
+      "games": 1000,
+      "losses": {
+        "agent_encoder_dropout": 998,
+        "gnubg_player": 2
+      },
+      "points_against": {
+        "agent_encoder_dropout": 2295,
+        "gnubg_player": 2
+      },
+      "points_for": {
+        "agent_encoder_dropout": 2,
+        "gnubg_player": 2295
+      },
+      "wins": {
+        "agent_encoder_dropout": 2,
+        "gnubg_player": 998
+      }
+    },
+    "agent_encoder_dropout||pubeval_player": {
+      "a": "agent_encoder_dropout",
+      "b": "pubeval_player",
+      "games": 1000,
+      "losses": {
+        "agent_encoder_dropout": 997,
+        "pubeval_player": 3
+      },
+      "points_against": {
+        "agent_encoder_dropout": 2159,
+        "pubeval_player": 3
+      },
+      "points_for": {
+        "agent_encoder_dropout": 3,
+        "pubeval_player": 2159
+      },
+      "wins": {
+        "agent_encoder_dropout": 3,
+        "pubeval_player": 997
+      }
+    },
+    "agent_encoder_dropout||random_player": {
+      "a": "agent_encoder_dropout",
+      "b": "random_player",
+      "games": 1000,
+      "losses": {
+        "agent_encoder_dropout": 556,
+        "random_player": 444
+      },
+      "points_against": {
+        "agent_encoder_dropout": 823,
+        "random_player": 652
+      },
+      "points_for": {
+        "agent_encoder_dropout": 652,
+        "random_player": 823
+      },
+      "wins": {
+        "agent_encoder_dropout": 444,
+        "random_player": 556
+      }
+    },
+    "agent_group5_submit||agent_micro": {
+      "a": "agent_group5_submit",
+      "b": "agent_micro",
+      "games": 1000,
+      "losses": {
+        "agent_group5_submit": 155,
+        "agent_micro": 845
+      },
+      "points_against": {
+        "agent_group5_submit": 193,
+        "agent_micro": 1241
+      },
+      "points_for": {
+        "agent_group5_submit": 1241,
+        "agent_micro": 193
+      },
+      "wins": {
+        "agent_group5_submit": 845,
+        "agent_micro": 155
+      }
+    },
+    "agent_group5_submit||agent_neural_plain": {
+      "a": "agent_group5_submit",
+      "b": "agent_neural_plain",
+      "games": 1000,
+      "losses": {
+        "agent_group5_submit": 1,
+        "agent_neural_plain": 999
+      },
+      "points_against": {
+        "agent_group5_submit": 1,
+        "agent_neural_plain": 2271
+      },
+      "points_for": {
+        "agent_group5_submit": 2271,
+        "agent_neural_plain": 1
+      },
+      "wins": {
+        "agent_group5_submit": 999,
+        "agent_neural_plain": 1
+      }
+    },
+    "agent_group5_submit||agent_ppo": {
+      "a": "agent_group5_submit",
+      "b": "agent_ppo",
+      "games": 1000,
+      "losses": {
+        "agent_group5_submit": 493,
+        "agent_ppo": 507
+      },
+      "points_against": {
+        "agent_group5_submit": 733,
+        "agent_ppo": 686
+      },
+      "points_for": {
+        "agent_group5_submit": 686,
+        "agent_ppo": 733
+      },
+      "wins": {
+        "agent_group5_submit": 507,
+        "agent_ppo": 493
+      }
+    },
+    "agent_group5_submit||agent_sarsa": {
+      "a": "agent_group5_submit",
+      "b": "agent_sarsa",
+      "games": 1000,
+      "losses": {
+        "agent_group5_submit": 5,
+        "agent_sarsa": 995
+      },
+      "points_against": {
+        "agent_group5_submit": 7,
+        "agent_sarsa": 1983
+      },
+      "points_for": {
+        "agent_group5_submit": 1983,
+        "agent_sarsa": 7
+      },
+      "wins": {
+        "agent_group5_submit": 995,
+        "agent_sarsa": 5
+      }
+    },
+    "agent_group5_submit||agent_tesauro_relu": {
+      "a": "agent_group5_submit",
+      "b": "agent_tesauro_relu",
+      "games": 1000,
+      "losses": {
+        "agent_group5_submit": 457,
+        "agent_tesauro_relu": 543
+      },
+      "points_against": {
+        "agent_group5_submit": 729,
+        "agent_tesauro_relu": 860
+      },
+      "points_for": {
+        "agent_group5_submit": 860,
+        "agent_tesauro_relu": 729
+      },
+      "wins": {
+        "agent_group5_submit": 543,
+        "agent_tesauro_relu": 457
+      }
+    },
+    "agent_group5_submit||agent_transformer": {
+      "a": "agent_group5_submit",
+      "b": "agent_transformer",
+      "games": 1000,
+      "losses": {
+        "agent_group5_submit": 477,
+        "agent_transformer": 523
+      },
+      "points_against": {
+        "agent_group5_submit": 727,
+        "agent_transformer": 764
+      },
+      "points_for": {
+        "agent_group5_submit": 764,
+        "agent_transformer": 727
+      },
+      "wins": {
+        "agent_group5_submit": 523,
+        "agent_transformer": 477
+      }
+    },
+    "agent_group5_submit||gnubg_player": {
+      "a": "agent_group5_submit",
+      "b": "gnubg_player",
+      "games": 1000,
+      "losses": {
+        "agent_group5_submit": 506,
+        "gnubg_player": 494
+      },
+      "points_against": {
+        "agent_group5_submit": 791,
+        "gnubg_player": 568
+      },
+      "points_for": {
+        "agent_group5_submit": 568,
+        "gnubg_player": 791
+      },
+      "wins": {
+        "agent_group5_submit": 494,
+        "gnubg_player": 506
+      }
+    },
+    "agent_group5_submit||pubeval_player": {
+      "a": "agent_group5_submit",
+      "b": "pubeval_player",
+      "games": 1000,
+      "losses": {
+        "agent_group5_submit": 269,
+        "pubeval_player": 731
+      },
+      "points_against": {
+        "agent_group5_submit": 450,
+        "pubeval_player": 874
+      },
+      "points_for": {
+        "agent_group5_submit": 874,
+        "pubeval_player": 450
+      },
+      "wins": {
+        "agent_group5_submit": 731,
+        "pubeval_player": 269
+      }
+    },
+    "agent_group5_submit||random_player": {
+      "a": "agent_group5_submit",
+      "b": "random_player",
+      "games": 1000,
+      "losses": {
+        "agent_group5_submit": 1,
+        "random_player": 999
+      },
+      "points_against": {
+        "agent_group5_submit": 1,
+        "random_player": 2371
+      },
+      "points_for": {
+        "agent_group5_submit": 2371,
+        "random_player": 1
+      },
+      "wins": {
+        "agent_group5_submit": 999,
+        "random_player": 1
+      }
+    },
+    "agent_micro||agent_neural_plain": {
+      "a": "agent_micro",
+      "b": "agent_neural_plain",
+      "games": 1000,
+      "losses": {
+        "agent_micro": 37,
+        "agent_neural_plain": 963
+      },
+      "points_against": {
+        "agent_micro": 40,
+        "agent_neural_plain": 1638
+      },
+      "points_for": {
+        "agent_micro": 1638,
+        "agent_neural_plain": 40
+      },
+      "wins": {
+        "agent_micro": 963,
+        "agent_neural_plain": 37
+      }
+    },
+    "agent_micro||agent_ppo": {
+      "a": "agent_micro",
+      "b": "agent_ppo",
+      "games": 1000,
+      "losses": {
+        "agent_micro": 792,
+        "agent_ppo": 208
+      },
+      "points_against": {
+        "agent_micro": 1051,
+        "agent_ppo": 229
+      },
+      "points_for": {
+        "agent_micro": 229,
+        "agent_ppo": 1051
+      },
+      "wins": {
+        "agent_micro": 208,
+        "agent_ppo": 792
+      }
+    },
+    "agent_micro||agent_sarsa": {
+      "a": "agent_micro",
+      "b": "agent_sarsa",
+      "games": 1000,
+      "losses": {
+        "agent_micro": 22,
+        "agent_sarsa": 978
+      },
+      "points_against": {
+        "agent_micro": 22,
+        "agent_sarsa": 1824
+      },
+      "points_for": {
+        "agent_micro": 1824,
+        "agent_sarsa": 22
+      },
+      "wins": {
+        "agent_micro": 978,
+        "agent_sarsa": 22
+      }
+    },
+    "agent_micro||agent_tesauro_relu": {
+      "a": "agent_micro",
+      "b": "agent_tesauro_relu",
+      "games": 1000,
+      "losses": {
+        "agent_micro": 792,
+        "agent_tesauro_relu": 208
+      },
+      "points_against": {
+        "agent_micro": 1236,
+        "agent_tesauro_relu": 256
+      },
+      "points_for": {
+        "agent_micro": 256,
+        "agent_tesauro_relu": 1236
+      },
+      "wins": {
+        "agent_micro": 208,
+        "agent_tesauro_relu": 792
+      }
+    },
+    "agent_micro||agent_transformer": {
+      "a": "agent_micro",
+      "b": "agent_transformer",
+      "games": 1000,
+      "losses": {
+        "agent_micro": 835,
+        "agent_transformer": 165
+      },
+      "points_against": {
+        "agent_micro": 1193,
+        "agent_transformer": 188
+      },
+      "points_for": {
+        "agent_micro": 188,
+        "agent_transformer": 1193
+      },
+      "wins": {
+        "agent_micro": 165,
+        "agent_transformer": 835
+      }
+    },
+    "agent_micro||gnubg_player": {
+      "a": "agent_micro",
+      "b": "gnubg_player",
+      "games": 1000,
+      "losses": {
+        "agent_micro": 833,
+        "gnubg_player": 167
+      },
+      "points_against": {
+        "agent_micro": 1324,
+        "gnubg_player": 176
+      },
+      "points_for": {
+        "agent_micro": 176,
+        "gnubg_player": 1324
+      },
+      "wins": {
+        "agent_micro": 167,
+        "gnubg_player": 833
+      }
+    },
+    "agent_micro||pubeval_player": {
+      "a": "agent_micro",
+      "b": "pubeval_player",
+      "games": 1000,
+      "losses": {
+        "agent_micro": 689,
+        "pubeval_player": 311
+      },
+      "points_against": {
+        "agent_micro": 1060,
+        "pubeval_player": 336
+      },
+      "points_for": {
+        "agent_micro": 336,
+        "pubeval_player": 1060
+      },
+      "wins": {
+        "agent_micro": 311,
+        "pubeval_player": 689
+      }
+    },
+    "agent_micro||random_player": {
+      "a": "agent_micro",
+      "b": "random_player",
+      "games": 1000,
+      "losses": {
+        "agent_micro": 4,
+        "random_player": 996
+      },
+      "points_against": {
+        "agent_micro": 5,
+        "random_player": 2324
+      },
+      "points_for": {
+        "agent_micro": 2324,
+        "random_player": 5
+      },
+      "wins": {
+        "agent_micro": 996,
+        "random_player": 4
+      }
+    },
+    "agent_neural_plain||agent_ppo": {
+      "a": "agent_neural_plain",
+      "b": "agent_ppo",
+      "games": 1000,
+      "losses": {
+        "agent_neural_plain": 997,
+        "agent_ppo": 3
+      },
+      "points_against": {
+        "agent_neural_plain": 2149,
+        "agent_ppo": 3
+      },
+      "points_for": {
+        "agent_neural_plain": 3,
+        "agent_ppo": 2149
+      },
+      "wins": {
+        "agent_neural_plain": 3,
+        "agent_ppo": 997
+      }
+    },
+    "agent_neural_plain||agent_sarsa": {
+      "a": "agent_neural_plain",
+      "b": "agent_sarsa",
+      "games": 1000,
+      "losses": {
+        "agent_neural_plain": 440,
+        "agent_sarsa": 560
+      },
+      "points_against": {
+        "agent_neural_plain": 460,
+        "agent_sarsa": 630
+      },
+      "points_for": {
+        "agent_neural_plain": 630,
+        "agent_sarsa": 460
+      },
+      "wins": {
+        "agent_neural_plain": 560,
+        "agent_sarsa": 440
+      }
+    },
+    "agent_neural_plain||agent_tesauro_relu": {
+      "a": "agent_neural_plain",
+      "b": "agent_tesauro_relu",
+      "games": 1000,
+      "losses": {
+        "agent_neural_plain": 999,
+        "agent_tesauro_relu": 1
+      },
+      "points_against": {
+        "agent_neural_plain": 2174,
+        "agent_tesauro_relu": 2
+      },
+      "points_for": {
+        "agent_neural_plain": 2,
+        "agent_tesauro_relu": 2174
+      },
+      "wins": {
+        "agent_neural_plain": 1,
+        "agent_tesauro_relu": 999
+      }
+    },
+    "agent_neural_plain||agent_transformer": {
+      "a": "agent_neural_plain",
+      "b": "agent_transformer",
+      "games": 1000,
+      "losses": {
+        "agent_neural_plain": 999,
+        "agent_transformer": 1
+      },
+      "points_against": {
+        "agent_neural_plain": 2359,
+        "agent_transformer": 1
+      },
+      "points_for": {
+        "agent_neural_plain": 1,
+        "agent_transformer": 2359
+      },
+      "wins": {
+        "agent_neural_plain": 1,
+        "agent_transformer": 999
+      }
+    },
+    "agent_neural_plain||gnubg_player": {
+      "a": "agent_neural_plain",
+      "b": "gnubg_player",
+      "games": 1000,
+      "losses": {
+        "agent_neural_plain": 999,
+        "gnubg_player": 1
+      },
+      "points_against": {
+        "agent_neural_plain": 2620,
+        "gnubg_player": 1
+      },
+      "points_for": {
+        "agent_neural_plain": 1,
+        "gnubg_player": 2620
+      },
+      "wins": {
+        "agent_neural_plain": 1,
+        "gnubg_player": 999
+      }
+    },
+    "agent_neural_plain||pubeval_player": {
+      "a": "agent_neural_plain",
+      "b": "pubeval_player",
+      "games": 1000,
+      "losses": {
+        "agent_neural_plain": 993,
+        "pubeval_player": 7
+      },
+      "points_against": {
+        "agent_neural_plain": 2348,
+        "pubeval_player": 7
+      },
+      "points_for": {
+        "agent_neural_plain": 7,
+        "pubeval_player": 2348
+      },
+      "wins": {
+        "agent_neural_plain": 7,
+        "pubeval_player": 993
+      }
+    },
+    "agent_neural_plain||random_player": {
+      "a": "agent_neural_plain",
+      "b": "random_player",
+      "games": 1000,
+      "losses": {
+        "agent_neural_plain": 304,
+        "random_player": 696
+      },
+      "points_against": {
+        "agent_neural_plain": 391,
+        "random_player": 1150
+      },
+      "points_for": {
+        "agent_neural_plain": 1150,
+        "random_player": 391
+      },
+      "wins": {
+        "agent_neural_plain": 696,
+        "random_player": 304
+      }
+    },
+    "agent_ppo||agent_sarsa": {
+      "a": "agent_ppo",
+      "b": "agent_sarsa",
+      "games": 1000,
+      "losses": {
+        "agent_ppo": 9,
+        "agent_sarsa": 991
+      },
+      "points_against": {
+        "agent_ppo": 10,
+        "agent_sarsa": 1850
+      },
+      "points_for": {
+        "agent_ppo": 1850,
+        "agent_sarsa": 10
+      },
+      "wins": {
+        "agent_ppo": 991,
+        "agent_sarsa": 9
+      }
+    },
+    "agent_ppo||agent_tesauro_relu": {
+      "a": "agent_ppo",
+      "b": "agent_tesauro_relu",
+      "games": 1000,
+      "losses": {
+        "agent_ppo": 460,
+        "agent_tesauro_relu": 540
+      },
+      "points_against": {
+        "agent_ppo": 687,
+        "agent_tesauro_relu": 819
+      },
+      "points_for": {
+        "agent_ppo": 819,
+        "agent_tesauro_relu": 687
+      },
+      "wins": {
+        "agent_ppo": 540,
+        "agent_tesauro_relu": 460
+      }
+    },
+    "agent_ppo||agent_transformer": {
+      "a": "agent_ppo",
+      "b": "agent_transformer",
+      "games": 1000,
+      "losses": {
+        "agent_ppo": 468,
+        "agent_transformer": 532
+      },
+      "points_against": {
+        "agent_ppo": 657,
+        "agent_transformer": 810
+      },
+      "points_for": {
+        "agent_ppo": 810,
+        "agent_transformer": 657
+      },
+      "wins": {
+        "agent_ppo": 532,
+        "agent_transformer": 468
+      }
+    },
+    "agent_ppo||gnubg_player": {
+      "a": "agent_ppo",
+      "b": "gnubg_player",
+      "games": 1000,
+      "losses": {
+        "agent_ppo": 551,
+        "gnubg_player": 449
+      },
+      "points_against": {
+        "agent_ppo": 815,
+        "gnubg_player": 511
+      },
+      "points_for": {
+        "agent_ppo": 511,
+        "gnubg_player": 815
+      },
+      "wins": {
+        "agent_ppo": 449,
+        "gnubg_player": 551
+      }
+    },
+    "agent_ppo||pubeval_player": {
+      "a": "agent_ppo",
+      "b": "pubeval_player",
+      "games": 1000,
+      "losses": {
+        "agent_ppo": 262,
+        "pubeval_player": 738
+      },
+      "points_against": {
+        "agent_ppo": 346,
+        "pubeval_player": 846
+      },
+      "points_for": {
+        "agent_ppo": 846,
+        "pubeval_player": 346
+      },
+      "wins": {
+        "agent_ppo": 738,
+        "pubeval_player": 262
+      }
+    },
+    "agent_ppo||random_player": {
+      "a": "agent_ppo",
+      "b": "random_player",
+      "games": 1000,
+      "losses": {
+        "agent_ppo": 0,
+        "random_player": 1000
+      },
+      "points_against": {
+        "agent_ppo": 0,
+        "random_player": 2392
+      },
+      "points_for": {
+        "agent_ppo": 2392,
+        "random_player": 0
+      },
+      "wins": {
+        "agent_ppo": 1000,
+        "random_player": 0
+      }
+    },
+    "agent_sarsa||agent_tesauro_relu": {
+      "a": "agent_sarsa",
+      "b": "agent_tesauro_relu",
+      "games": 1000,
+      "losses": {
+        "agent_sarsa": 994,
+        "agent_tesauro_relu": 6
+      },
+      "points_against": {
+        "agent_sarsa": 1984,
+        "agent_tesauro_relu": 7
+      },
+      "points_for": {
+        "agent_sarsa": 7,
+        "agent_tesauro_relu": 1984
+      },
+      "wins": {
+        "agent_sarsa": 6,
+        "agent_tesauro_relu": 994
+      }
+    },
+    "agent_sarsa||agent_transformer": {
+      "a": "agent_sarsa",
+      "b": "agent_transformer",
+      "games": 1000,
+      "losses": {
+        "agent_sarsa": 998,
+        "agent_transformer": 2
+      },
+      "points_against": {
+        "agent_sarsa": 2120,
+        "agent_transformer": 2
+      },
+      "points_for": {
+        "agent_sarsa": 2,
+        "agent_transformer": 2120
+      },
+      "wins": {
+        "agent_sarsa": 2,
+        "agent_transformer": 998
+      }
+    },
+    "agent_sarsa||gnubg_player": {
+      "a": "agent_sarsa",
+      "b": "gnubg_player",
+      "games": 1000,
+      "losses": {
+        "agent_sarsa": 997,
+        "gnubg_player": 3
+      },
+      "points_against": {
+        "agent_sarsa": 2406,
+        "gnubg_player": 3
+      },
+      "points_for": {
+        "agent_sarsa": 3,
+        "gnubg_player": 2406
+      },
+      "wins": {
+        "agent_sarsa": 3,
+        "gnubg_player": 997
+      }
+    },
+    "agent_sarsa||pubeval_player": {
+      "a": "agent_sarsa",
+      "b": "pubeval_player",
+      "games": 1000,
+      "losses": {
+        "agent_sarsa": 981,
+        "pubeval_player": 19
+      },
+      "points_against": {
+        "agent_sarsa": 2182,
+        "pubeval_player": 19
+      },
+      "points_for": {
+        "agent_sarsa": 19,
+        "pubeval_player": 2182
+      },
+      "wins": {
+        "agent_sarsa": 19,
+        "pubeval_player": 981
+      }
+    },
+    "agent_sarsa||random_player": {
+      "a": "agent_sarsa",
+      "b": "random_player",
+      "games": 1000,
+      "losses": {
+        "agent_sarsa": 414,
+        "random_player": 586
+      },
+      "points_against": {
+        "agent_sarsa": 482,
+        "random_player": 780
+      },
+      "points_for": {
+        "agent_sarsa": 780,
+        "random_player": 482
+      },
+      "wins": {
+        "agent_sarsa": 586,
+        "random_player": 414
+      }
+    },
+    "agent_tesauro_relu||agent_transformer": {
+      "a": "agent_tesauro_relu",
+      "b": "agent_transformer",
+      "games": 1000,
+      "losses": {
+        "agent_tesauro_relu": 553,
+        "agent_transformer": 447
+      },
+      "points_against": {
+        "agent_tesauro_relu": 902,
+        "agent_transformer": 693
+      },
+      "points_for": {
+        "agent_tesauro_relu": 693,
+        "agent_transformer": 902
+      },
+      "wins": {
+        "agent_tesauro_relu": 447,
+        "agent_transformer": 553
+      }
+    },
+    "agent_tesauro_relu||gnubg_player": {
+      "a": "agent_tesauro_relu",
+      "b": "gnubg_player",
+      "games": 1000,
+      "losses": {
+        "agent_tesauro_relu": 555,
+        "gnubg_player": 445
+      },
+      "points_against": {
+        "agent_tesauro_relu": 910,
+        "gnubg_player": 538
+      },
+      "points_for": {
+        "agent_tesauro_relu": 538,
+        "gnubg_player": 910
+      },
+      "wins": {
+        "agent_tesauro_relu": 445,
+        "gnubg_player": 555
+      }
+    },
+    "agent_tesauro_relu||pubeval_player": {
+      "a": "agent_tesauro_relu",
+      "b": "pubeval_player",
+      "games": 1000,
+      "losses": {
+        "agent_tesauro_relu": 292,
+        "pubeval_player": 708
+      },
+      "points_against": {
+        "agent_tesauro_relu": 469,
+        "pubeval_player": 876
+      },
+      "points_for": {
+        "agent_tesauro_relu": 876,
+        "pubeval_player": 469
+      },
+      "wins": {
+        "agent_tesauro_relu": 708,
+        "pubeval_player": 292
+      }
+    },
+    "agent_tesauro_relu||random_player": {
+      "a": "agent_tesauro_relu",
+      "b": "random_player",
+      "games": 1000,
+      "losses": {
+        "agent_tesauro_relu": 0,
+        "random_player": 1000
+      },
+      "points_against": {
+        "agent_tesauro_relu": 0,
+        "random_player": 2464
+      },
+      "points_for": {
+        "agent_tesauro_relu": 2464,
+        "random_player": 0
+      },
+      "wins": {
+        "agent_tesauro_relu": 1000,
+        "random_player": 0
+      }
+    },
+    "agent_transformer||gnubg_player": {
+      "a": "agent_transformer",
+      "b": "gnubg_player",
+      "games": 1000,
+      "losses": {
+        "agent_transformer": 522,
+        "gnubg_player": 478
+      },
+      "points_against": {
+        "agent_transformer": 812,
+        "gnubg_player": 557
+      },
+      "points_for": {
+        "agent_transformer": 557,
+        "gnubg_player": 812
+      },
+      "wins": {
+        "agent_transformer": 478,
+        "gnubg_player": 522
+      }
+    },
+    "agent_transformer||pubeval_player": {
+      "a": "agent_transformer",
+      "b": "pubeval_player",
+      "games": 1000,
+      "losses": {
+        "agent_transformer": 269,
+        "pubeval_player": 731
+      },
+      "points_against": {
+        "agent_transformer": 415,
+        "pubeval_player": 862
+      },
+      "points_for": {
+        "agent_transformer": 862,
+        "pubeval_player": 415
+      },
+      "wins": {
+        "agent_transformer": 731,
+        "pubeval_player": 269
+      }
+    },
+    "agent_transformer||random_player": {
+      "a": "agent_transformer",
+      "b": "random_player",
+      "games": 1000,
+      "losses": {
+        "agent_transformer": 0,
+        "random_player": 1000
+      },
+      "points_against": {
+        "agent_transformer": 0,
+        "random_player": 2494
+      },
+      "points_for": {
+        "agent_transformer": 2494,
+        "random_player": 0
+      },
+      "wins": {
+        "agent_transformer": 1000,
+        "random_player": 0
+      }
+    },
+    "gnubg_player||pubeval_player": {
+      "a": "gnubg_player",
+      "b": "pubeval_player",
+      "games": 1000,
+      "losses": {
+        "gnubg_player": 264,
+        "pubeval_player": 736
+      },
+      "points_against": {
+        "gnubg_player": 324,
+        "pubeval_player": 942
+      },
+      "points_for": {
+        "gnubg_player": 942,
+        "pubeval_player": 324
+      },
+      "wins": {
+        "gnubg_player": 736,
+        "pubeval_player": 264
+      }
+    },
+    "gnubg_player||random_player": {
+      "a": "gnubg_player",
+      "b": "random_player",
+      "games": 1000,
+      "losses": {
+        "gnubg_player": 0,
+        "random_player": 1000
+      },
+      "points_against": {
+        "gnubg_player": 0,
+        "random_player": 2734
+      },
+      "points_for": {
+        "gnubg_player": 2734,
+        "random_player": 0
+      },
+      "wins": {
+        "gnubg_player": 1000,
+        "random_player": 0
+      }
+    },
+    "pubeval_player||random_player": {
+      "a": "pubeval_player",
+      "b": "random_player",
+      "games": 1000,
+      "losses": {
+        "pubeval_player": 3,
+        "random_player": 997
+      },
+      "points_against": {
+        "pubeval_player": 3,
+        "random_player": 2582
+      },
+      "points_for": {
+        "pubeval_player": 2582,
+        "random_player": 3
+      },
+      "wins": {
+        "pubeval_player": 997,
+        "random_player": 3
+      }
+    }
+  }
+}
